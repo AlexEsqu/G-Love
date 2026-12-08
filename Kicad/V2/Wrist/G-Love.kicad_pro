@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 2.2,
-          "width": 1.8
+          "height": 1.8,
+          "width": 1.2
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,10 +60,10 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.25,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -490,6 +490,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -805,7 +806,7 @@
         "uuid": "808bc5ea-49ac-4454-ba77-8b20d01ce159"
       }
     ],
-    "used_designators": "FSR_1-5,FSR_8-11,+5V1-22,U_1,C1-64,J1-10,PWR1-22,#FLG1-2,SW1-2,GNDA1,J_1-3,FS1-5,#PWR1-40,#PWR42-44,Y1-2,FB1,CD1,GND1-58,GND60-71,GND147,GND150,GND156,GND166-182,F1,U1-14,D1-10,#GND1-3,flow1-31,TP1-18,R1-54,SW_1-2,FS_1-6,PF1",
+    "used_designators": "#FLG1-2,#GND1-3,#PWR1-40,#PWR42-44,+5V1-22,C1-64,CD1,D1-10,F1,FB1,FS1-5,FSR_1-5,FSR_8-11,FS_1-6,GND1-58,GND60-71,GND147,GND150,GND156,GND166-182,GNDA1,J1-10,J_1-3,PF1,PWR1-22,R1-54,SW1-2,SW_1-2,TP1-18,U1-14,U_1,Y1-2,flow1-31",
     "variants": []
   },
   "sheets": [
